@@ -1,0 +1,147 @@
+{
+  "publishedAt": "2026-11-23",
+  "weekOf": "Nov 16–23, 2026",
+  "intro": "Microsoft had the biggest paid search week: it rebuilt its automated bidding model and confirmed ads inside Bing AI Overviews in every market except China. Google put a collapsible AI Mode sidebar on desktop and gave the Search Console API a branded vs. non-branded split. The FBI also linked SEO poisoning on hacked WordPress sites to $28 million in ransomware, so it's a good week to audit client sites before Black Friday.",
+  "stories": [
+    {
+      "id": "s1",
+      "category": "paid-search",
+      "source": "Search Engine Land",
+      "url": "https://searchengineland.com/microsoft-advertising-upgrades-automated-bidding-for-faster-more-consistent-results-502328",
+      "title": "Microsoft Advertising rebuilds its automated bidding model",
+      "summary": "Microsoft calls this its biggest bidding upgrade in a decade. The model that predicts conversion likelihood and value now uses more signals, and Microsoft says advertisers on Maximize Conversion Value or Target ROAS saw about 10% more conversion value per click at a similar ROAS. Bids also react roughly twice as fast when a CPA or ROAS target changes. The rollout is automatic and runs into 2027.",
+      "takeaway": "Expect some movement in Microsoft value-based campaigns, and judge them after about 30 conversions rather than in the first few days.",
+      "needsAction": false
+    },
+    {
+      "id": "s2",
+      "category": "paid-search",
+      "source": "Search Engine Land",
+      "url": "https://searchengineland.com/microsoft-advertising-brings-ads-to-ai-overviews-on-bing-502673",
+      "title": "Microsoft confirms ads inside Bing AI Overviews",
+      "summary": "Ads now appear next to AI-generated answers in Bing AI Overviews in every market except China. No new campaign type is needed: existing Search, Performance Max and AI Max campaigns are eligible. Microsoft hasn't announced separate reporting or placement controls for the new spot.",
+      "takeaway": "Microsoft traffic may shift toward AI Overview placements without any way to break them out in reporting yet.",
+      "needsAction": false
+    },
+    {
+      "id": "s3",
+      "category": "search",
+      "source": "Search Engine Roundtable",
+      "url": "https://seroundtable.com/fbi-says-seo-poisoning-led-to-28-million-in-ransomware-payments-42546.html",
+      "title": "FBI links SEO poisoning on hacked WordPress sites to $28M in ransomware",
+      "summary": "An FBI FLASH alert says the Gootloader group compromised more than 1,000 WordPress sites and used them to rank for low-competition queries, which led to over $28 million in ransomware payments. Warning signs include unrelated new indexed pages, odd legal-themed queries in Search Console and manual actions. The FBI recommends checking core files against official checksums and watching for unexpected plugin, theme or .htaccess changes.",
+      "takeaway": "Check client WordPress sites and Search Console query reports for pages or queries that don't belong there.",
+      "needsAction": true
+    },
+    {
+      "id": "s4",
+      "category": "search",
+      "source": "Search Engine Roundtable",
+      "url": "https://seroundtable.com/google-search-rolls-out-ai-mode-sidebar-42580.html",
+      "title": "Google rolls out a collapsible AI Mode sidebar on desktop",
+      "summary": "Google began a global desktop rollout of a sidebar that lists recent AI Mode conversations so people can reopen, search or continue them, and connect a Gemini Notebook. Google tested the same panel on results pages in October. Mobile availability hasn't been announced.",
+      "takeaway": "AI Mode is getting a permanent place on the Google homepage, which makes repeat AI Mode sessions easier.",
+      "needsAction": false
+    },
+    {
+      "id": "s5",
+      "category": "search",
+      "source": "Search Engine Roundtable",
+      "url": "https://www.seroundtable.com/google-dropping-ai-mode-again-42534.html",
+      "title": "Google is also testing search without the AI Mode tab",
+      "summary": "At the same time, some searchers are seeing results pages without the AI Mode tab and without the \"Ask anything\" follow-up box under AI Overviews. Google hasn't commented, and it's the second such test in a few weeks.",
+      "takeaway": "Google is still experimenting with where AI Mode lives, so treat any traffic pattern tied to its placement as provisional.",
+      "needsAction": false
+    },
+    {
+      "id": "s6",
+      "category": "analytics",
+      "source": "PPC Land",
+      "url": "https://ppc.land/googles-search-console-api-now-splits-brand-traffic-back-to-february-21/",
+      "title": "Search Console API adds branded vs. non-branded data and Lens traffic",
+      "summary": "The Search Analytics API now accepts a brandedClassification dimension (BRANDED or NON_BRANDED) with data going back to February 21 for eligible properties. A new webMultimodal search type covers Google Lens, Circle to Search and image uploads, and a filterLists field lets one request filter by several countries or devices.",
+      "takeaway": "Agency reporting pipelines can now separate brand and non-brand organic performance straight from the API.",
+      "needsAction": false
+    },
+    {
+      "id": "s7",
+      "category": "search",
+      "source": "Search Engine Land",
+      "url": "https://searchengineland.com/google-knowledge-graph-update-november-2026-502552",
+      "title": "Google's November Knowledge Graph update cut about 10% of person entities",
+      "summary": "Kalicube's daily tracking found Person entities fell 10.1% overnight while company entities barely moved. Most of the removed entities were ambiguous or poorly defined; well-established identities stayed.",
+      "takeaway": "Executives and spokespeople with thin, inconsistent online profiles are the most likely to lose knowledge panels.",
+      "needsAction": false
+    },
+    {
+      "id": "s8",
+      "category": "search",
+      "source": "PPC Land",
+      "url": "https://ppc.land/site-exits-google-ai-overviews-and-ai-mode-clicks-barely-move/",
+      "title": "A site that opted out of AI Overviews lost impressions, not clicks",
+      "summary": "SEO consultant Brodie Clark shared a case where a site used Search Console's \"Search generative AI\" setting to leave AI Overviews and AI Mode. Hundreds of thousands of daily impressions went away, but clicks barely changed. It's a single anecdote with no site name or figures, and AI-feature clicks can't be isolated in Google's reporting.",
+      "takeaway": "Opting out may cost visibility more than traffic, but it's too early to recommend it on one example.",
+      "needsAction": false
+    },
+    {
+      "id": "s9",
+      "category": "paid-search",
+      "source": "Search Engine Land",
+      "url": "https://searchengineland.com/google-local-services-ads-historical-reports-are-now-available-to-download-502284",
+      "title": "Google lets advertisers download historical Local Services Ads reports",
+      "summary": "As LSA moves into Google Ads, advertisers can download past reports from the LSA redirection page. The export covers lead totals and lead spend by phone, message and booking, but not impressions or clicks, and old performance reports won't carry over to Google Ads.",
+      "takeaway": "Download LSA history for each client before or right after migration, since the old dashboard closes.",
+      "needsAction": true
+    },
+    {
+      "id": "s10",
+      "category": "paid-search",
+      "source": "Search Engine Roundtable",
+      "url": "https://seroundtable.com/google-ads-commercial-exemptions-us-elections-42547.html",
+      "title": "Google clarifies when ads featuring politicians skip election verification",
+      "summary": "Google added commercial exemptions to its US election ads policy. Ads that show a candidate only to promote a government program or a commercial product, with no political message, no longer need Election Ads verification.",
+      "takeaway": "Fewer brand or public-sector ads should get caught in election-ad disapprovals.",
+      "needsAction": false
+    },
+    {
+      "id": "s11",
+      "category": "paid-search",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/chatgpt-ads-us-spend-70-million-october-adclarity",
+      "title": "US ChatGPT ad spend reached an estimated $70.7M in October",
+      "summary": "AdClarity estimates US advertisers spent $70.7 million on ChatGPT ads in October, up 127% from April, and $110.6 million across the 24 countries it tracks. Developer and programming software was the biggest category at about a quarter of spend. AdClarity changed its market coverage over time, so month-to-month growth isn't a perfect comparison.",
+      "takeaway": "ChatGPT ads are now a real budget line, although spend is still small next to search.",
+      "needsAction": false
+    },
+    {
+      "id": "s12",
+      "category": "social",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/11/18/instagram-finally-lets-users-edit-stories-after-publishing-but-theres-a-catch/",
+      "title": "Instagram now lets you edit a Story for 15 minutes after posting",
+      "summary": "Adam Mosseri announced that text, music, stickers and drawings on a Story can be edited within 15 minutes of posting, and views and replies are kept. You still can't swap the photo or video, and edited Stories carry a label. The feature is rolling out gradually.",
+      "takeaway": "Social teams can fix typos or wrong links in Stories without deleting them and losing engagement.",
+      "needsAction": false
+    },
+    {
+      "id": "s13",
+      "category": "commerce",
+      "source": "PYMNTS",
+      "url": "https://www.pymnts.com/commerce/ecommerce/2026/adyen-taps-klarna-to-enable-agentic-commerce-payment-options-beyond-cards/",
+      "title": "Klarna becomes the first non-card option in Adyen's AI agent checkout",
+      "summary": "Merchants that already offer Klarna through Adyen can turn it on for purchases made by AI shopping agents without new integration work. Shoppers still review and confirm each order. It follows Shopify's Fall '26 Edition, which brought Shop Pay checkout into personal agents.",
+      "takeaway": "Agent checkout is spreading through payment providers, so retailers can support it without building it themselves.",
+      "needsAction": false
+    },
+    {
+      "id": "s14",
+      "category": "commerce",
+      "source": "Quartz",
+      "url": "https://qz.com/holiday-shoppers-ai-agents-gifts-checkout-payment-111726",
+      "title": "Few holiday shoppers trust AI agents to buy for them yet",
+      "summary": "A Salesforce holiday survey found only 12% of US shoppers have let their own AI agent make a purchase. Among people who use agents, 22% said one was blocked from finishing a purchase, and 27% said one bought something too expensive.",
+      "takeaway": "AI agents are good for discovery this season, but most shoppers still complete purchases themselves.",
+      "needsAction": false
+    }
+  ]
+}
