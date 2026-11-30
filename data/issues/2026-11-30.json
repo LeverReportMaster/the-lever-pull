@@ -1,0 +1,137 @@
+{
+  "publishedAt": "2026-11-30",
+  "weekOf": "Nov 23–30, 2026",
+  "intro": "Google's November core update finished on November 24, and Google immediately preannounced a December core update, so rankings will move again before year-end. The same day Google opened a Search ranking hub and documented how AI Overviews and AI Mode pick their links, while new data shows those links sitting lower in the answers. On the commerce side, Black Friday set an online sales record and AI-referred retail traffic roughly doubled.",
+  "stories": [
+    {
+      "id": "s1",
+      "category": "search",
+      "source": "PPC Land",
+      "url": "https://ppc.land/google-preannounces-a-december-core-update-as-ai-overview-links-slide-down/",
+      "title": "November core update is done, and a December core update is coming",
+      "summary": "Google marked the November 2026 core update complete on November 24 after about two weeks, the third core update this year. About an hour later it preannounced a December core update without a start date, which is the first time it has given notice of the next update like this. Ranking shifts from November overlapped Black Friday traffic, so it's harder than usual to tell what changed and why.",
+      "takeaway": "Compare client organic performance from before November 10 with the period after November 24 now, before the December update muddies the data.",
+      "needsAction": true
+    },
+    {
+      "id": "s2",
+      "category": "search",
+      "source": "Search Engine Land",
+      "url": "https://searchengineland.com/google-releases-new-search-ranking-transparency-hub-502957",
+      "title": "Google opens a Search ranking hub and explains how AI answers pick links",
+      "summary": "A new Search Central hub brings together ranking principles, a commitment to give advance notice of significant updates on the Search Status Dashboard, and a form for feedback tied to a specific update. A companion page explains how AI Overviews and AI Mode choose, check and attribute sources, starting from the normal ranked results. Google says the feedback form isn't a manual appeal, and the documentation gives no weights or placement rules.",
+      "takeaway": "Google is saying strong traditional rankings are still the way into AI answers, so there's no separate AI ranking playbook to chase.",
+      "needsAction": false
+    },
+    {
+      "id": "s3",
+      "category": "search",
+      "source": "Search Engine Roundtable",
+      "url": "https://seroundtable.com/google-pushing-links-in-ai-overviews-down-42600.html",
+      "title": "Links in AI Overviews are moving further down the answer",
+      "summary": "Peec AI tracking shows the share of AI Overviews whose first inline link appears in the top third of the answer fell from about 77% in late September to about 52% by November 20, with sharp drops in October. Separately, Google is testing a layout that moves source links to the bottom of the answer. The data measures link position, not how many links are shown.",
+      "takeaway": "Being cited in an AI Overview may bring fewer clicks than it used to, because the citation is now often lower in the answer.",
+      "needsAction": false
+    },
+    {
+      "id": "s4",
+      "category": "search",
+      "source": "Search Engine Land",
+      "url": "https://searchengineland.com/google-ai-mode-dive-deeper-is-now-live-502838",
+      "title": "AI Mode adds a \"dive deeper\" section with article thumbnails",
+      "summary": "Google is rolling out a dive deeper block at the end of some AI Mode responses that shows related articles as larger, thumbnail-style links. It's one of several recent changes meant to make links in AI Mode more visible to users.",
+      "takeaway": "Strong images and clear headlines may matter more as AI Mode shows links as visual cards.",
+      "needsAction": false
+    },
+    {
+      "id": "s5",
+      "category": "search",
+      "source": "Search Engine Roundtable",
+      "url": "https://www.seroundtable.com/google-ai-mode-multiple-images-42620.html",
+      "title": "AI Mode now accepts up to 10 images in one query",
+      "summary": "Google is rolling out support for attaching up to 10 photos to a single AI Mode search in the Google app, turning the camera shutter into a plus button. It appears to be enabled server-side, and Google hasn't shared a rollout schedule or country list.",
+      "takeaway": "Visual and multi-product searches are growing, so good product imagery and image data keep getting more important for retailers.",
+      "needsAction": false
+    },
+    {
+      "id": "s6",
+      "category": "search",
+      "source": "Search Engine Roundtable",
+      "url": "https://www.seroundtable.com/google-starsearch-42594.html",
+      "title": "A Google job listing mentions \"StarSearch,\" a Discover system for low-traffic content",
+      "summary": "A Discover engineering job post names StarSearch, an internal system the listing calls the intelligent gatekeeper for Discover's content ecosystem. An SEO who spotted it believes StarSearch handles very low-traffic content. Google hasn't explained it publicly.",
+      "takeaway": "This is an early hint at how Discover filters smaller publishers, but there's nothing to act on yet.",
+      "needsAction": false
+    },
+    {
+      "id": "s7",
+      "category": "paid-search",
+      "source": "Search Engine Land",
+      "url": "https://searchengineland.com/chatgpt-ads-adds-audience-metrics-and-expands-business-agents-503051",
+      "title": "ChatGPT ads add audience metrics, a \"Learn more\" link and wider Business Agents",
+      "summary": "OpenAI's November 25 update adds audience reach and frequency metrics to ChatGPT Ads Manager and expands Business Agents, the branded assistants advertisers can connect to their ads. Single-image ads now show a default \"Learn more\" link to the existing landing page, and product feeds get sale-price controls.",
+      "takeaway": "ChatGPT ads now have the basic reach reporting clients will expect before moving test budget there.",
+      "needsAction": false
+    },
+    {
+      "id": "s8",
+      "category": "paid-search",
+      "source": "Search Engine Roundtable",
+      "url": "https://www.seroundtable.com/google-ads-search-insights-42626.html",
+      "title": "Google Ads search insights shows what Google's AI matched and wrote",
+      "summary": "Advertisers shared screenshots of a search insights report that shows which searches triggered ads, which ad copy and assets appeared, and where people landed. It separates what the advertiser added from what Google's AI matched, wrote or expanded. The feature isn't brand new, but few people had covered it.",
+      "takeaway": "This report is useful for checking what AI Max and broad match are doing with client queries and ad copy.",
+      "needsAction": false
+    },
+    {
+      "id": "s9",
+      "category": "analytics",
+      "source": "Social Media Today",
+      "url": "https://www.socialmediatoday.com/news/youtube-adds-co-view-counts-to-ctv-metrics/875425/",
+      "title": "YouTube adds estimated TV co-viewers to view counts",
+      "summary": "YouTube is adding modeled co-views, meaning extra people estimated to be watching together on a TV, to public view counts and the ad-facing public views metric. Engaged views and unique viewers don't include them. YouTube hasn't published how the model works, and co-viewing estimates vary a lot between measurement vendors.",
+      "takeaway": "YouTube CTV view numbers may rise without any real change in performance, so note this when comparing periods.",
+      "needsAction": false
+    },
+    {
+      "id": "s10",
+      "category": "paid-social",
+      "source": "PPC Land",
+      "url": "https://ppc.land/linkedin-will-block-eu-campaigns-without-a-political-declaration-from-dec-15/",
+      "title": "LinkedIn will reject EU campaigns without a political declaration from Dec 15",
+      "summary": "LinkedIn's November API update says campaigns targeting the EU will be rejected starting December 15, 2026, unless they include the political-ad declaration required under the EU's political advertising rules. Campaigns created in Campaign Manager already ask for it, but tools that build campaigns through the API need to send the field.",
+      "takeaway": "Make sure any EU-targeted LinkedIn campaigns, especially those built through third-party tools or the API, include the declaration before December 15.",
+      "needsAction": true
+    },
+    {
+      "id": "s11",
+      "category": "paid-social",
+      "source": "PPC Land",
+      "url": "https://ppc.land/one-meta-ad-can-now-carry-up-to-5-existing-posts/",
+      "title": "One Meta ad can now use up to five existing posts",
+      "summary": "Advertisers can now attach up to five organic posts to a single ad, and Meta decides which post each person sees. It's another step toward letting Meta's system pick the creative, along with the recent removal of manual placements for Sales, Leads and App campaigns.",
+      "takeaway": "Grouping top organic posts into one ad is an easy way to test which ones work best as paid content.",
+      "needsAction": false
+    },
+    {
+      "id": "s12",
+      "category": "paid-social",
+      "source": "PPC Land",
+      "url": "https://ppc.land/six-seconds-can-now-count-as-a-watched-video-ad-on-meta/",
+      "title": "Meta ThruPlay optimization gets a 6-second option",
+      "summary": "Advertisers report a new 6-second setting for ThruPlay in Awareness and Engagement campaigns, next to the default 15 seconds. Meta hasn't formally announced it or given a rollout date.",
+      "takeaway": "Short-form video campaigns can optimize for a shorter watch, but ThruPlay numbers won't be comparable across the two settings.",
+      "needsAction": false
+    },
+    {
+      "id": "s13",
+      "category": "commerce",
+      "source": "The Agile Brand Guide",
+      "url": "https://agilebrandguide.com/black-friday-weekend-2026-online-sales-beat-the-forecasts-while-store-traffic-fell/",
+      "title": "Black Friday online sales hit a record as AI-referred traffic doubles",
+      "summary": "Adobe reported $13.1 billion in US Black Friday online sales, up about 11% and above its forecast, with traffic from AI tools to retail sites up about 100% from last year and 162% on Thanksgiving. Salesforce, which measures differently, reported US online orders up about 5% and said bots made up about 27% of Black Friday site traffic. Store visits fell compared with 2025.",
+      "takeaway": "AI assistants are now a noticeable holiday referral source, so check how they show up in client analytics before year-end reporting.",
+      "needsAction": false
+    }
+  ]
+}
