@@ -1,0 +1,137 @@
+{
+  "publishedAt": "2026-12-07",
+  "weekOf": "Nov 30–Dec 7, 2026",
+  "intro": "A busy week for Google Ads settings: Performance Max now pulls landing-page images by default on new campaigns, a featured actions banner is switching on for eligible lead-gen advertisers, and exact and phrase match can now show ads in AI Overviews and AI Mode. In Europe, Shopping ads leave Italy on December 16 and the EEA Shopping carousel is being rebuilt around comparison shopping services. Cyber Monday set another online record, with AI-referred visits converting far better than other traffic.",
+  "stories": [
+    {
+      "id": "s1",
+      "category": "search",
+      "source": "Search Engine Roundtable",
+      "url": "https://seroundtable.com/google-favorites-combines-preferred-sources-and-follow-42647.html",
+      "title": "Google merges Preferred Sources and Discover Follow into \"Favorites\"",
+      "summary": "On December 1 Google replaced Preferred Sources in Search and Follow in Discover with a single Favorites list that carries existing choices over automatically. Favorites applies across Top Stories, Discover, AI Mode and AI Overviews. Google says use of Preferred Sources grew more than sevenfold this year and that people are about twice as likely to click sites they've marked as preferred.",
+      "takeaway": "Publisher and content clients should keep prompting loyal readers to add them as a favorite, since that now boosts them in AI surfaces too.",
+      "needsAction": false
+    },
+    {
+      "id": "s2",
+      "category": "search",
+      "source": "Search Engine Roundtable",
+      "url": "https://seroundtable.com/google-ai-mode-navigational-site-feature-42688.html",
+      "title": "AI Mode shows a site card for navigational searches",
+      "summary": "Google rolled out a navigational card in AI Mode that looks like a top organic result with sitelinks when someone searches for a specific website. Sometimes the card appears by itself and sometimes an AI answer follows underneath. A Google Search engineering lead acknowledged the feature but said the team is still deciding how it should behave.",
+      "takeaway": "Brand searches in AI Mode can still send people straight to the client's site, so clean sitelinks and brand pages still matter.",
+      "needsAction": false
+    },
+    {
+      "id": "s3",
+      "category": "search",
+      "source": "Search Engine Roundtable",
+      "url": "https://www.seroundtable.com/google-search-live-gemini-4-42668.html",
+      "title": "Google Search Live now runs on Gemini 4",
+      "summary": "Search Live, the real-time voice and camera conversation mode in the Google app, has been moved to the Gemini 4 model. Google is steadily upgrading the models behind its AI search features, which tends to change which sources get pulled into answers.",
+      "takeaway": "Voice and camera search keeps getting more capable, so keep an eye on how clients' brands show up in conversational answers.",
+      "needsAction": false
+    },
+    {
+      "id": "s4",
+      "category": "paid-search",
+      "source": "Search Engine Roundtable",
+      "url": "https://seroundtable.com/google-ads-exact-phrase-match-ai-42680.html",
+      "title": "Exact and phrase match can now trigger ads in AI Overviews and AI Mode",
+      "summary": "Google's help documentation now says exact and phrase match keywords are eligible to show ads in AI Overviews and AI Mode when the query shows direct commercial intent. That reverses Google's earlier position that only broad match, AI Max and Performance Max could reach these placements. Ads still can't be targeted only to AI surfaces or excluded from them separately from Search.",
+      "takeaway": "Accounts that kept tight match types can now reach some AI placements without switching to broad match or AI Max.",
+      "needsAction": false
+    },
+    {
+      "id": "s5",
+      "category": "paid-search",
+      "source": "Search Engine Roundtable",
+      "url": "https://seroundtable.com/google-ads-featured-actions-42655.html",
+      "title": "Google Ads featured actions puts a contact banner on advertiser sites",
+      "summary": "A new beta called featured actions adds a Google-provided banner to the top of the landing page, offering Call, WhatsApp or a lead form, for people who arrive from a Search ad inside the Google Search app. It's on by default for eligible lead-gen campaigns and has no extra click cost. It can be switched off per action type under Admin, Account settings, Featured actions.",
+      "takeaway": "Check lead-gen accounts for this setting and decide with each client whether Google should overlay their site.",
+      "needsAction": true
+    },
+    {
+      "id": "s6",
+      "category": "paid-search",
+      "source": "Google Ads Developer Blog",
+      "url": "https://developers.google.com/ads/blog/posts/2026/10/upcoming-changes-to-image-extraction-in",
+      "title": "New Performance Max campaigns now pull landing-page images by default",
+      "summary": "Since December 4, image extraction is turned on for newly created Performance Max campaigns in the UI, Editor and API, even when Dynamic images is off at the account level. Existing campaigns keep their current settings. Some Google help pages still describe the old behavior.",
+      "takeaway": "For brands with strict image approvals, turn off landing page images in Asset optimization on every new PMax campaign.",
+      "needsAction": true
+    },
+    {
+      "id": "s7",
+      "category": "paid-search",
+      "source": "The Bureau of Investigative Journalism",
+      "url": "https://www.thebureauinvestigates.com/stories/2026-12-01/google-to-roll-out-ads-on-gemini-and-use-chat-data-for-targeting",
+      "title": "Report: Google is preparing ads for the Gemini app",
+      "summary": "A Google DeepMind job listing seeks an engineering director to bring advertising to the Gemini app, with ads matched to commercial intent in conversations. Google has not announced anything and has previously said there are no current plans for ads in the app. Google has said Gemini chats aren't used for ad targeting today.",
+      "takeaway": "Treat Gemini as a likely future ad channel alongside ChatGPT ads, but there's nothing to buy yet.",
+      "needsAction": false
+    },
+    {
+      "id": "s8",
+      "category": "commerce",
+      "source": "Search Engine Roundtable",
+      "url": "https://www.seroundtable.com/google-shopping-ads-italy-removal-42672.html",
+      "title": "Google Shopping ads will stop showing in Italy on December 16",
+      "summary": "Because of an interim court injunction, Google will stop showing Shopping ads, including CSS Shopping ads and local inventory ads, on Search, Image Search and Lens in Italy from December 16. Free listings, text ads, YouTube and display in Italy are unaffected, and Google plans a new European Shopping format in January 2027.",
+      "takeaway": "Retail clients selling into Italy should move holiday budget to Search, PMax or other channels before December 16.",
+      "needsAction": true
+    },
+    {
+      "id": "s9",
+      "category": "commerce",
+      "source": "Search Engine Roundtable",
+      "url": "https://seroundtable.com/css-google-shopping-carousel-changes-42679.html",
+      "title": "CSSs will compete for the whole Shopping carousel in the EEA",
+      "summary": "According to a Google notice shared by a CSS partner, comparison shopping services in the EEA will bid to show their own version of the entire Shopping ads carousel, starting December 7. The winning CSS gets its name in a header and the first slot. The UK and Switzerland aren't included, and carousel controls arrive in Google Ads in early January.",
+      "takeaway": "Expect Shopping performance in EEA markets to shift as this rolls out, and ask your CSS partner how they'll handle it.",
+      "needsAction": false
+    },
+    {
+      "id": "s10",
+      "category": "commerce",
+      "source": "Adobe",
+      "url": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record",
+      "title": "Cyber Monday hits $15.6B as AI-referred visits convert 72% better",
+      "summary": "Adobe reported a record $15.6 billion in US Cyber Monday online spending, up 9.5% from last year and above its forecast. Traffic to retail sites from AI tools rose 91% year over year, and those visits converted 72% better and brought 103% more revenue per visit than other traffic. About 59% of sales happened on mobile.",
+      "takeaway": "AI-referred traffic is now some of the most valuable holiday traffic, so make sure it's broken out in client reporting.",
+      "needsAction": false
+    },
+    {
+      "id": "s11",
+      "category": "analytics",
+      "source": "PPC Land",
+      "url": "https://ppc.land/google-tags-uk-clicks-from-its-ai-answers-two-days-before-a-cma-deadline/",
+      "title": "Google tags UK clicks from AI answers with googsrc=ai-uk",
+      "summary": "Since December 1, Google adds a googsrc=ai-uk parameter to organic links that UK users click in AI Overviews, AI Mode and Discover's AI features. It isn't added to ad clicks, and the same value covers all three surfaces. The tag also shows up on links people share, and redirects can strip it.",
+      "takeaway": "For clients with UK traffic, set up a GA4 segment or custom dimension on this parameter and check that redirects keep it.",
+      "needsAction": true
+    },
+    {
+      "id": "s12",
+      "category": "analytics",
+      "source": "PPC Land",
+      "url": "https://ppc.land/google-ad-manager-reports-will-show-the-empty-seconds-in-video-ad-breaks/",
+      "title": "Google Ad Manager reports will show unfilled seconds in video ad breaks",
+      "summary": "Google Ad Manager is adding report fields this month that show how many seconds of each video ad break were requested, filled and left empty. Until now, publishers could see unfilled slots but not how much time went unsold.",
+      "takeaway": "Publisher clients get a clearer view of unsold CTV and video inventory for pricing and yield decisions.",
+      "needsAction": false
+    },
+    {
+      "id": "s13",
+      "category": "paid-social",
+      "source": "AP via CP24",
+      "url": "https://www.cp24.com/news/world/2026/12/03/eu-regulator-calls-on-meta-to-overhaul-how-it-handles-scam-ads-on-facebook-and-instagram/",
+      "title": "EU says Meta didn't properly assess scam ads on Facebook and Instagram",
+      "summary": "The European Commission issued a preliminary finding that Meta failed to properly assess the risk of scam ads on its platforms and urged it to overhaul how it handles them. Meta rejected the findings and can respond before any decision or fine.",
+      "takeaway": "Expect tighter advertiser verification and more ad reviews on Meta in the EU, which could slow approvals for new accounts.",
+      "needsAction": false
+    }
+  ]
+}
