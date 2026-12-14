@@ -1,0 +1,167 @@
+{
+  "publishedAt": "2026-12-14",
+  "weekOf": "Dec 7–14, 2026",
+  "intro": "Google ran a one-day spam update while SEOs braced for the preannounced December core update, and rankings were already shaking before it started. AI-search measurement took a step forward: Search Console's API now returns generative AI clicks and impressions, and the same data shows up in Google Analytics. On the paid side, Google Ads Search insights now splits results by AI Max feature, Utah joined the list of states blocked for prediction market ads, and Cloudflare set a January 15 date to start sharing page insights with AI services by default.",
+  "stories": [
+    {
+      "id": "s1",
+      "category": "search",
+      "source": "Search Engine Roundtable",
+      "url": "https://www.seroundtable.com/google-december-2026-spam-update-done-42721.html",
+      "title": "Google's December spam update finished in about a day",
+      "summary": "Google started its December 2026 spam update on December 8 and marked it complete on December 9, roughly 28 hours later, far faster than the week it had suggested. It applies globally to all languages and is the fifth spam update this year. Google didn't name the tactics it targeted, and it hadn't preannounced this one.",
+      "takeaway": "If a client saw a sharp drop on December 8–9, review it against Google's spam policies before blaming the coming core update.",
+      "needsAction": false
+    },
+    {
+      "id": "s2",
+      "category": "search",
+      "source": "Search Engine Roundtable",
+      "url": "https://seroundtable.com/google-pre-core-update-volatility-42744.html",
+      "title": "Rankings swing hard ahead of the December core update",
+      "summary": "Rank trackers showed heavy volatility around December 11 even though Google had not started the December core update it preannounced in November. Google's status dashboard still says only that the update is scheduled for December, and Google says it will post when rollout begins. Recent core updates have taken about two to three weeks to finish.",
+      "takeaway": "Hold off on reacting to mid-December ranking changes until the core update is confirmed and finished, and set client expectations for holiday-period volatility.",
+      "needsAction": false
+    },
+    {
+      "id": "s3",
+      "category": "analytics",
+      "source": "Search Engine Roundtable",
+      "url": "https://www.seroundtable.com/google-sc-ai-api-access-42726.html",
+      "title": "Search Console API now returns AI Overviews and AI Mode performance",
+      "summary": "The Search Analytics API gained an optional scope setting that returns clicks, impressions and CTR from generative AI features such as AI Overviews and AI Mode. The APIs also now support platform properties for Instagram, TikTok, X and YouTube. Google's Search Central blog paired the change with deeper generative AI and property group insights inside Search Console.",
+      "takeaway": "AI-search visibility can now be pulled into client dashboards and reporting tools automatically instead of copied out of the interface.",
+      "needsAction": false
+    },
+    {
+      "id": "s4",
+      "category": "analytics",
+      "source": "Search Engine Roundtable",
+      "url": "https://www.seroundtable.com/google-analytics-search-console-generative-ai-metrics-42740.html",
+      "title": "Google Analytics adds Search Console's generative AI metrics",
+      "summary": "Properties linked to Search Console can now see generative AI impressions and clicks from AI Overviews and AI Mode inside Google Analytics. Google keeps these figures separate from GA's own metrics, so they aren't blended into users, sessions or key events. The integration builds on the new API access released the same week.",
+      "takeaway": "Check that client GA4 properties are linked to Search Console so the AI-search numbers are available in one place.",
+      "needsAction": false
+    },
+    {
+      "id": "s5",
+      "category": "search",
+      "source": "Search Engine Roundtable",
+      "url": "https://seroundtable.com/google-ai-overviews-external-links-drop-42743.html",
+      "title": "External links in AI Overviews spiked to 71%, then fell to 15%",
+      "summary": "Data from Peec AI showed the share of AI Overviews with an external link in the answer text jumping to about 71% before dropping back to 15% on December 11. In September the same measure was around 26%. Google hasn't explained the swing, and it appears to be testing how and where it links out.",
+      "takeaway": "Treat AI Overview click-through as unstable for now and avoid drawing conclusions from a single week of AI referral data.",
+      "needsAction": false
+    },
+    {
+      "id": "s6",
+      "category": "search",
+      "source": "Search Engine Roundtable",
+      "url": "https://seroundtable.com/google-ai-mode-where-learn-more-42736.html",
+      "title": "AI Mode adds \"Where to learn more\" cards that link to sites",
+      "summary": "Google is showing a scrollable carousel labeled \"Where to learn more\" at the bottom of some AI Mode answers. The cards link out to websites, social profiles and articles on the topic, and appear below any ad. Google hasn't documented the unit, which was first spotted in testing in November.",
+      "takeaway": "Another organic placement in AI Mode is opening up, so track whether client pages appear in these cards for key topics.",
+      "needsAction": false
+    },
+    {
+      "id": "s7",
+      "category": "search",
+      "source": "Search Engine Roundtable",
+      "url": "https://seroundtable.com/google-search-quality-raters-guidelines-updated-42734.html",
+      "title": "Google updates its Search Quality Rater Guidelines",
+      "summary": "On December 10 Google published its first rater guidelines update in about 15 months, adding seven pages. New material covers multipart queries, how to interpret search intent, mildly misleading content and outdated content. Google called it a minor update that doesn't change its overall rating approach.",
+      "takeaway": "For content that answers several related questions, make sure each part is covered, since raters now score multipart queries explicitly.",
+      "needsAction": false
+    },
+    {
+      "id": "s8",
+      "category": "search",
+      "source": "Search Engine Roundtable",
+      "url": "https://www.seroundtable.com/chatgpt-business-hub-open-to-more-businesses-and-adds-verification-methods-42741.html",
+      "title": "ChatGPT Business Hub opens to more businesses and adds verification options",
+      "summary": "OpenAI's help page for Business Hub no longer limits eligibility to ecommerce and online service businesses, and it dropped the note that new local listings generally can't be added. Businesses can now verify with a DNS record, an HTML meta tag, an HTML file upload or Cloudflare. Business Agents are still limited to US ecommerce and online service businesses.",
+      "takeaway": "Service and local clients that couldn't claim a ChatGPT profile last month may be able to now.",
+      "needsAction": false
+    },
+    {
+      "id": "s9",
+      "category": "paid-search",
+      "source": "Search Engine Land",
+      "url": "https://searchengineland.com/google-ads-adds-ai-feature-performance-breakdowns-to-search-insights-504222",
+      "title": "Google Ads Search insights breaks out performance by AI Max feature",
+      "summary": "The Search insights report now lets advertisers expand a Google AI row to see how individual AI Max features and combinations performed. Breakdowns include search term matching alone and paired with text customization or final URL expansion. Google's help page says any impression where Google AI generated or changed part of the ad is attributed to that row.",
+      "takeaway": "Use the new rows to compare AI Max feature combinations on conversion value and ROAS before deciding which ones to keep on.",
+      "needsAction": false
+    },
+    {
+      "id": "s10",
+      "category": "paid-search",
+      "source": "Search Engine Roundtable",
+      "url": "https://www.seroundtable.com/google-ai-mode-ads-urls-42727.html",
+      "title": "Google tests showing URLs on sponsored results in AI Mode",
+      "summary": "Some AI Mode searches now show the advertiser's URL under the headline of sponsored results at the bottom of the answer. The same ad appeared with and without the URL in side-by-side checks, which points to a live test. Google hasn't announced it.",
+      "takeaway": "Keep display paths and landing-page domains clean, since they may become more visible in AI Mode ads.",
+      "needsAction": false
+    },
+    {
+      "id": "s11",
+      "category": "commerce",
+      "source": "Search Engine Land",
+      "url": "https://searchengineland.com/google-ads-introduces-commerce-media-reporting-for-retailers-and-marketplaces-504219",
+      "title": "Google Ads gives retailers a report on their brand partners' ad results",
+      "summary": "Allowlisted retailers and marketplaces in Google's commerce media program can now open an Advertising partners report under Tools > Commerce media. It shows cost, impressions, clicks, conversions and conversion value for each brand or seller account, without campaign-level detail. Brands still see only their own campaigns.",
+      "takeaway": "Brand clients buying commerce media through a retailer should expect that retailer to see their spend and results.",
+      "needsAction": false
+    },
+    {
+      "id": "s12",
+      "category": "paid-search",
+      "source": "PPC Land",
+      "url": "https://ppc.land/google-bans-prediction-market-ads-in-utah-the-sixth-us-state-shut-out/",
+      "title": "Google blocks prediction market ads in Utah",
+      "summary": "Google's prediction markets policy now prohibits these ads in Utah as of December 9, joining Connecticut, Michigan, Nevada, New York and Ohio. Google gave no reason in its notice. Separately, a trade report says Google will allow crypto exchange and wallet ads in Brazil from December 16.",
+      "takeaway": "Any prediction market client running US-wide campaigns should exclude Utah to avoid disapprovals.",
+      "needsAction": true
+    },
+    {
+      "id": "s13",
+      "category": "paid-search",
+      "source": "PPC Land",
+      "url": "https://ppc.land/microsoft-names-the-campaigns-that-reach-pinterest-and-its-discover-feed/",
+      "title": "Microsoft names the campaigns that can run on Pinterest and its Discover feed",
+      "summary": "Microsoft Advertising's December 10 newsletter says Performance Max, Search and Audience campaigns can extend into Pinterest's home feed, search and related Pins. The Edge and Windows Discover feed is open to Performance Max, Audience, and Search or Shopping campaigns that already serve on display placements. Pinterest announced the partnership in late November.",
+      "takeaway": "Check placement reports on Microsoft campaigns so you know when spend starts flowing to Pinterest and Discover.",
+      "needsAction": false
+    },
+    {
+      "id": "s14",
+      "category": "commerce",
+      "source": "Search Engine Roundtable",
+      "url": "https://seroundtable.com/google-merchant-center-unified-pricing-view-42706.html",
+      "title": "Merchant Center's new pricing scorecard moves sale-price clicks out of Promotions",
+      "summary": "Google added a Unified Pricing View to Merchant Center on December 7, a scorecard at the top of Analytics > Pricing. It shows clicks driven by sale prices, promotions, price changes and automated discounts in one place. Clicks from sale prices and price drops no longer appear in the Promotions report.",
+      "takeaway": "If a client's Promotions report shows fewer clicks this month, look in the new pricing scorecard before assuming promotions underperformed.",
+      "needsAction": false
+    },
+    {
+      "id": "s15",
+      "category": "search",
+      "source": "Search Engine Journal",
+      "url": "https://www.searchenginejournal.com/cloudflare-will-extend-page-data-sharing-for-ai-to-every-site/601028/",
+      "title": "Cloudflare will share page insights with AI services by default from January 15",
+      "summary": "Cloudflare is turning on a setting called Share site and page insights, which tells participating search and AI services whether a page exists, loads, has changed and how much interest it gets. It doesn't share page content or visitor data. New sites have it on since December 8, and existing sites on every plan switch on January 15, 2027, with an opt-out under Agent Readiness in the dashboard.",
+      "takeaway": "Decide with each client on Cloudflare whether to keep the setting on or turn it off before January 15.",
+      "needsAction": true
+    },
+    {
+      "id": "s16",
+      "category": "social",
+      "source": "Relevant Audience",
+      "url": "https://www.relevantaudience.com/tiktok-ads/asa-bans-tiktok-creator-ads-ai-study-apps/",
+      "title": "UK regulator bans nine TikTok creator ads for AI study apps",
+      "summary": "The UK Advertising Standards Authority upheld complaints against nine TikTok creator videos promoting AI study apps on December 9. The posts weren't clearly labeled as ads and made grade-improvement claims the advertisers couldn't back up. The rulings apply in the UK only.",
+      "takeaway": "Make sure paid creator content for UK audiences is clearly labeled as an ad and that performance claims can be substantiated.",
+      "needsAction": false
+    }
+  ]
+}
